@@ -11,7 +11,7 @@
 * <img src="https://raw.githubusercontent.com/Lutuki/lutuki/refs/heads/main/1287020515243982909.gif" width="16"/> GRAPHIC DESIGNER & DEVELOPER
 * 💥 Tengo 18 años
 * ⚙️ Actualmente estudiando **Técnico Superior en Automatización y Robótica Industrial**
-* 🔗 Más información sobre mi en [lutukisolo.site](https://lutukisolo.site/)
+* 🔗 Más información sobre mi en [lutukisolo.com](https://lutukisolo.com/)
 
 <hr/>
   
